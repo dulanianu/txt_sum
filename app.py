@@ -1,4 +1,4 @@
-import torchi
+import torch
 import gradio as gr
 
 from transformers import pipeline
@@ -12,7 +12,7 @@ def summary(input):
 gr.close_all()
 
 demo = gr.Interface(fn=summary,
-                   inputs=[gr.Textbox(label="Input text to summarize", linies=6)]),
+                   inputs=[gr.Textbox(label="Input text to summarize", lines=6)],
                    outputs=[gr.Textbox(label="Summarized text", lines=4)],
                    title='Text Summarize',
                    description="This Application will be used to summarize the text")
